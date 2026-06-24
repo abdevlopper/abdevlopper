@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Bonjour, je suis Abdel
 
-<!--
-**abdevlopper/abdevlopper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeur Full Stack passionné par le développement web et les solutions métier.
 
-Here are some ideas to get you started:
+## 🚀 Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML5
+- CSS3
+- JavaScript
+- React JS
+- PHP
+- Laravel
+- MySQL
+- MongoDB
+- Docker
+- Git & GitHub
+
+## 📂 Projets
+
+### 🏨 Smart Riad Management
+Système de gestion de réservations, tâches et chiffre d'affaires d'un riad.
+
+### 🌱 Nursery Management System
+Plateforme de gestion d'une pépinière en ligne avec produits et services.
+
+### 🍯 HoneyShop
+Site vitrine pour la vente de miel, pollen, propolis et produits dérivés.
+
+### 🚗 Used Cars Marketplace
+Site vitrine de vente de voitures d'occasion.
+
+## 📫 Contact
+
+- GitHub : github.com/abdevlopper
